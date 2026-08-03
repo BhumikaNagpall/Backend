@@ -1,4 +1,4 @@
-//js
+
 const output = document.getElementById("output");
 
 function saveLocal() {
