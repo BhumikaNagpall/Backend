@@ -1,0 +1,79 @@
+
+.container {
+  width: 95%;
+  max-width: 1000px;
+  margin: 5px auto;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  text-align: left;
+}
+
+h1, h2, h3 {
+  text-align: left;
+}
+
+h1 {
+  font-size: 24px;
+}
+
+.subtitle {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+button {
+  border: none;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:nth-child(1) {
+  background: #e0efff;
+  color: #2785d5;
+}
+
+button:nth-child(2) {
+  background: #d9f5e4;
+  color: #25844b;
+}
+
+button:nth-child(3) {
+  background: #fce7d9;
+  color: #a75d32;
+}
+
+button:nth-child(4) {
+  background: #fbdfe2;
+  color: #d64d59;
+}
+
+.message {
+  color: #25844b;
+  font-weight: bold;
+  margin: 25px 10px;
+  font-size: 15px;
+}
+
+.product {
+  padding: 12px 0;
+  border-top: 1px solid #e5e5e5;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.product p {
+  font-size: 16px;
+  line-height: 1.5;
+}
